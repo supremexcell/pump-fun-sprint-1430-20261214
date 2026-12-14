@@ -37,10 +37,10 @@ CFG = {
     "tp": 0.25,
     "sl": -0.15,
     "hold": 4,                   # maximum hold, slots from fill
-    "buy_slip": 800,
+    "buy_slip": 550,
     "sell_slip": 10000,
     # guardrail pacing
-    "pace": 3300,                # one completed round trip per this many slots
+    "pace": 3400,                # one completed round trip per this many slots
     "t1_behind": 1,              # tier thresholds on the pace deficit
     "t2_behind": 3,
     "t1_dev_lo": 0,
