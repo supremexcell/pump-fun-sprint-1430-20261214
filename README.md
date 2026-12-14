@@ -10,7 +10,7 @@ no creator sell, real reserves of at least 1.25 SOL, and the price still
 within 1.45x of the create price. Launches whose creator bought under
 1 SOL are sized at 70% of the harness cap. Exits are fast: +25% take
 profit, -15% stop, immediate exit on a creator sell, and a 4-slot maximum
-hold; buy orders carry an 800 bps slippage cap so a launch that has
+hold; buy orders carry a 550 bps slippage cap so a launch that has
 already moved in the two-slot latency is skipped rather than chased.
 A pacing rule relaxes the launch filter at minimum size whenever the
 completed round-trip count falls behind the pace needed for the 20-coin
